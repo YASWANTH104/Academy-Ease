@@ -19,17 +19,6 @@ This project is an enhanced version of a basic Todo application, built with Reac
 -   **react-datepicker**: For the custom date range selection UI.
 -   **Vite**: For a fast development environment.
 
-## Project Structure
-
-The project follows a modular structure for better organization and scalability:
-
-src/
-├── components/     # Reusable UI components (TaskCard, FilterBar, etc.)
-├── context/        # React Context for global state management (TaskContext)
-├── pages/          # Main application pages (Home)
-├── utils/          # Utility functions (date helpers)
-└── ...             # Other standard React files
-
 ## Getting Started
 
 ### Prerequisites
