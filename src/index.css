@@ -1,0 +1,182 @@
+/* src/index.css */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  width: 100%;
+}
+
+.home-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+header h1 {
+  font-size: 2.5em;
+  margin-bottom: 1em;
+}
+
+/* Add Task Form */
+.add-task-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.add-task-form input[type="text"],
+.add-task-form select,
+.add-task-form .react-datepicker-wrapper input {
+  padding: 10px;
+  border: 1px solid #444;
+  border-radius: 6px;
+  background-color: #333;
+  color: white;
+  font-size: 1em;
+}
+
+.add-task-form input[type="text"] {
+ flex-grow: 1;
+ min-width: 200px;
+}
+
+.add-task-form button {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background-color: #535bf2;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+.add-task-form button:hover {
+  border-color: #747bff;
+}
+
+/* Filter Bar */
+.filter-bar {
+  background-color: #2c2c2c;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.filter-bar h4 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.filters button, .date-picker-wrapper .react-datepicker__input-container input {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #555;
+  background-color: transparent;
+  color: #ccc;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filters button:hover {
+  background-color: #444;
+  border-color: #777;
+}
+
+.filters button.active, .date-picker-wrapper input.active {
+  background-color: #535bf2;
+  color: white;
+  border-color: #535bf2;
+}
+
+/* Task List */
+.task-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.task-card {
+  background-color: #333;
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: left;
+  border: 1px solid #444;
+  position: relative;
+}
+
+.task-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.task-due-date {
+  font-size: 0.8em;
+  color: #aaa;
+}
+
+.task-text {
+  margin: 0;
+  font-size: 1.1em;
+  color: #eee;
+}
+
+.delete-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #ff475722;
+    border: none;
+    color: #ff4757;
+    border-radius: 5px;
+    padding: 3px 8px;
+    cursor: pointer;
+    font-size: 0.8em;
+}
+
+/* Priority Badge */
+.priority-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  font-weight: 500;
+  border: 1px solid;
+}
+
+.priority-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.no-tasks-message {
+  color: #888;
+  padding: 2rem;
+}
